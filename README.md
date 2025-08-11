@@ -1,4 +1,3 @@
-Bien sûr ! Voici un fichier `README.md` complet et bien structuré pour ton projet. Tu peux copier-coller ce contenu directement dans un fichier nommé `README.md` à la racine de ton projet Flutter.
 
 ---
 
@@ -45,7 +44,7 @@ Assurez-vous d'avoir le **SDK Flutter** installé sur votre machine. Pour plus d
 
 1.  **Clonez le dépôt** (ou téléchargez les fichiers dans un dossier) :
     ```sh
-    git clone https://votre-lien-vers-le-depot.git
+    git clone https://hub.smatflow.net/smatflow-training/exercice-flutter-sondage_login-zacharie.git
     cd mon_app_sondage
     ```
 
