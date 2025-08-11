@@ -28,14 +28,11 @@ Ceci est une application mobile Flutter simple qui permet aux utilisateurs de s'
 *   **[http](https://pub.dev/packages/http)**: Pour effectuer des requêtes HTTP vers les APIs.
 *   **[flutter_secure_storage](https://pub.dev/packages/flutter_secure_storage)**: Pour stocker le token d'authentification de manière sécurisée sur l'appareil.
 
-## 📱 Captures d'écran (Exemples)
+## 📱 Captures d'écran 
 
-*(Ici, vous pourriez insérer des captures d'écran de votre application)*
-
-|  Écran de connexion   |   Écran d'inscription    |      Liste des sondages      |          Page de vote          |         Après vote         |
-|:---------------------:|:------------------------:|:----------------------------:|:------------------------------:|:--------------------------:|
-| *(capture/login.png)* | *(capture/register.png)* | *(capture/list_sondage.png)* | *(capture/detail_sondage.png)* | *(capture/apres_vote.png)* |
-
+| Écran de connexion | Écran d'inscription | Liste des sondages | Page de vote | Après vote |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="./capture/login.png" width="250"> | <img src="./capture/register.png" width="250"> | <img src="./capture/list_sondage.png" width="250"> | <img src="./capture/detail_sondage.png" width="250"> | <img src="./capture/apres_vote.png" width="250"> |
 ## ⚙️ Démarrage
 
 Suivez ces instructions pour obtenir une copie du projet et le faire fonctionner sur votre machine locale.
