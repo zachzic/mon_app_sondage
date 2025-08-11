@@ -30,9 +30,9 @@ Ceci est une application mobile Flutter simple qui permet aux utilisateurs de s'
 
 ## 📱 Captures d'écran 
 
-| Écran de connexion | Écran d'inscription | Liste des sondages | Page de vote | Après vote |
-|:---:|:---:|:---:|:---:|:---:|
-| <img src="./capture/login.png" width="250"> | <img src="./capture/register.png" width="250"> | <img src="./capture/list_sondage.png" width="250"> | <img src="./capture/detail_sondage.png" width="250"> | <img src="./capture/apres_vote.png" width="250"> |
+|              Écran de connexion              |               Écran d'inscription               |                 Liste des sondages                  |                     Page de vote                      |                    Après vote                     |
+|:--------------------------------------------:|:-----------------------------------------------:|:---------------------------------------------------:|:-----------------------------------------------------:|:-------------------------------------------------:|
+| <img src="./captures/login.png" width="250"> | <img src="./captures/register.png" width="250"> | <img src="./captures/list_sondage.png" width="250"> | <img src="./captures/detail_sondage.png" width="250"> | <img src="./captures/apres_vote.png" width="250"> |
 ## ⚙️ Démarrage
 
 Suivez ces instructions pour obtenir une copie du projet et le faire fonctionner sur votre machine locale.
