@@ -40,6 +40,9 @@ dev_dependencies:
     sdk: flutter
   http: ^1.2.1
   flutter_secure_storage: ^9.1.0
+  animate_do: ^3.3.4         # Pour des animations simples (fade, slide, etc.)
+  page_transition: ^2.1.0    # Pour de belles transitions entre les pages
+  flutter_staggered_animations: ^1.1.1 # Pour animer les listes
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
